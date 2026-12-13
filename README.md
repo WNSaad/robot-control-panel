@@ -6,7 +6,7 @@ Web pages for controlling a robot: six arm motor sliders and base direction butt
 
 ## Pages
 - `motors.html`: set, save and view motor angles
-- `button.html`: forward, backward, left, right and stop commands
+- `button.html`: forward, backward, left, right and stop commands, with an IBM Watson Assistant chat widget (needs an active Watson Assistant instance)
 
 ![Motor panel](motors-panel.png)
 ![Direction panel](direction-panel.png)
