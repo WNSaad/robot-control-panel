@@ -1,0 +1,14 @@
+CREATE DATABASE IF NOT EXISTS robotdb;
+USE robotdb;
+
+CREATE TABLE motors (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    motor1 INT, motor2 INT, motor3 INT, motor4 INT, motor5 INT, motor6 INT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE dirction1 (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    command VARCHAR(10) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
